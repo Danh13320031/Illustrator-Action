@@ -1,0 +1,6640 @@
+/version 3
+/name [ 10
+	43617264205669736974
+]
+/isOpen 0
+/actionCount 7
+/action-1 {
+	/name [ 16
+		2d2d2043617264205669736974202d2d
+	]
+	/keyIndex 0
+	/colorIndex 0
+	/isOpen 1
+	/eventCount 0
+}
+/action-2 {
+	/name [ 30
+		43617264205669736974204e67616e67202d2039636d207820352e34636d
+	]
+	/keyIndex 0
+	/colorIndex 4
+	/isOpen 0
+	/eventCount 28
+	/event-1 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_newDocument)
+		/localizedName [ 3
+			4e6577
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 24
+		/parameter-1 {
+			/key 1851878757
+			/showInPalette -1
+			/type (ustring)
+			/value [ 30
+				43617264205669736974204e67616e67202d2039636d207820352e34636d
+			]
+		}
+		/parameter-2 {
+			/key 1936028774
+			/showInPalette -1
+			/type (ustring)
+			/value [ 106
+				433a5c55736572735c44454c4c5c417070446174615c526f616d696e675c4164
+				6f62655c41646f626520496c6c7573747261746f722032352053657474696e67
+				735c656e5f55535c7836345c4e657720446f63756d656e742050726f66696c65
+				735c5072696e742e6169
+			]
+		}
+		/parameter-3 {
+			/key 1668246642
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-4 {
+			/key 2003072104
+			/showInPalette -1
+			/type (real)
+			/value 255.1181102362
+		}
+		/parameter-5 {
+			/key 1751476596
+			/showInPalette -1
+			/type (real)
+			/value 153.0708661417
+		}
+		/parameter-6 {
+			/key 1920298098
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-7 {
+			/key 1918989172
+			/showInPalette -1
+			/type (integer)
+			/value 300
+		}
+		/parameter-8 {
+			/key 1886941298
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-9 {
+			/key 1953653102
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-10 {
+			/key 1852662114
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-11 {
+			/key 1633841763
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-12 {
+			/key 1633840244
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-13 {
+			/key 1633842032
+			/showInPalette -1
+			/type (real)
+			/value 20.0
+		}
+		/parameter-14 {
+			/key 1818653794
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-15 {
+			/key 1919382626
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-16 {
+			/key 1953460322
+			/showInPalette -1
+			/type (real)
+			/value 1.4173
+		}
+		/parameter-17 {
+			/key 1651471458
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-18 {
+			/key 1818454882
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-19 {
+			/key 1735537010
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-20 {
+			/key 1735536999
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-21 {
+			/key 1735536994
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-22 {
+			/key 1735537266
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-23 {
+			/key 1735537255
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-24 {
+			/key 1735537250
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+	}
+	/event-2 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 51.9157648087
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 15.7778277993
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-3 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_rectTool)
+		/localizedName [ 14
+			52656374616e676c6520546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 6
+		/parameter-1 {
+			/key 1953460076
+			/showInPalette -1
+			/type (integer)
+			/value 15
+		}
+		/parameter-2 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 34.5744680851
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1751607412
+			/showInPalette -1
+			/type (unit real)
+			/value 4.2553191489
+			/unit 592476268
+		}
+		/parameter-4 {
+			/key 1668182644
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-5 {
+			/key 1668183128
+			/showInPalette -1
+			/type (unit real)
+			/value 102.6134751773
+			/unit 592476268
+		}
+		/parameter-6 {
+			/key 1668183129
+			/showInPalette -1
+			/type (unit real)
+			/value -35.6808510638
+			/unit 592476268
+		}
+	}
+	/event-4 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -42.9078014184
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 1.0638297872
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-5 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -57.5780141844
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 3.0141843972
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-6 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 15.1595744681
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 29.475177305
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-7 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 0.3971631206
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-8 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -148.8155469928
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-9 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 98.4042553191
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 48.7588652482
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-10 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 137.2989613
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 84.8971072765
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-11 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0014075273
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-12 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -86.524822695
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -55.4964539007
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-13 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_clear)
+		/localizedName [ 5
+			436c656172
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-14 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 1
+		/parameter-1 {
+			/key 1836349808
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 20
+				537761702066696c6c20616e64207374726f6b65
+			]
+			/value 7
+		}
+	}
+	/event-15 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 127.5590551181
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -4.2553191489
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527559055
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-16 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.75
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-17 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-18 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-19 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 8
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-6 {
+			/key 1685284913
+			/showInPalette -1
+			/type (unit real)
+			/value 2.0
+			/unit 592476268
+		}
+		/parameter-7 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-8 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-20 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 2
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 12
+				5374726f6b6520636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-21 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 12
+				5374726f6b6520636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 47.0130443573
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 11.932554841
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-22 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-23 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 127.5590551181
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -148.8014184397
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527559055
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-24 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-25 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 4.1205673759
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -76.5354444882
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 155.9054889764
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-26 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-27 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 250.9290780142
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -76.5354444882
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 155.9054889764
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-28 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+}
+/action-3 {
+	/name [ 28
+		43617264205669736974204e67616e67202d2039636d20782035636d
+	]
+	/keyIndex 0
+	/colorIndex 4
+	/isOpen 0
+	/eventCount 28
+	/event-1 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_newDocument)
+		/localizedName [ 3
+			4e6577
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 24
+		/parameter-1 {
+			/key 1851878757
+			/showInPalette -1
+			/type (ustring)
+			/value [ 28
+				43617264205669736974204e67616e67202d2039636d20782035636d
+			]
+		}
+		/parameter-2 {
+			/key 1936028774
+			/showInPalette -1
+			/type (ustring)
+			/value [ 106
+				433a5c55736572735c44454c4c5c417070446174615c526f616d696e675c4164
+				6f62655c41646f626520496c6c7573747261746f722032352053657474696e67
+				735c656e5f55535c7836345c4e657720446f63756d656e742050726f66696c65
+				735c5072696e742e6169
+			]
+		}
+		/parameter-3 {
+			/key 1668246642
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-4 {
+			/key 2003072104
+			/showInPalette -1
+			/type (real)
+			/value 255.1181102362
+		}
+		/parameter-5 {
+			/key 1751476596
+			/showInPalette -1
+			/type (real)
+			/value 141.7322834646
+		}
+		/parameter-6 {
+			/key 1920298098
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-7 {
+			/key 1918989172
+			/showInPalette -1
+			/type (integer)
+			/value 300
+		}
+		/parameter-8 {
+			/key 1886941298
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-9 {
+			/key 1953653102
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-10 {
+			/key 1852662114
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-11 {
+			/key 1633841763
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-12 {
+			/key 1633840244
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-13 {
+			/key 1633842032
+			/showInPalette -1
+			/type (real)
+			/value 20.0
+		}
+		/parameter-14 {
+			/key 1818653794
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-15 {
+			/key 1919382626
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-16 {
+			/key 1953460322
+			/showInPalette -1
+			/type (real)
+			/value 1.4173
+		}
+		/parameter-17 {
+			/key 1651471458
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-18 {
+			/key 1818454882
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-19 {
+			/key 1735537010
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-20 {
+			/key 1735536999
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-21 {
+			/key 1735536994
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-22 {
+			/key 1735537266
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-23 {
+			/key 1735537255
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-24 {
+			/key 1735537250
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+	}
+	/event-2 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_rectTool)
+		/localizedName [ 14
+			52656374616e676c6520546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 6
+		/parameter-1 {
+			/key 1953460076
+			/showInPalette -1
+			/type (integer)
+			/value 15
+		}
+		/parameter-2 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 3.3687943262
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1751607412
+			/showInPalette -1
+			/type (unit real)
+			/value 33.3333333333
+			/unit 592476268
+		}
+		/parameter-4 {
+			/key 1668182644
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-5 {
+			/key 1668183128
+			/showInPalette -1
+			/type (unit real)
+			/value 49.2446808511
+			/unit 592476268
+		}
+		/parameter-6 {
+			/key 1668183129
+			/showInPalette -1
+			/type (unit real)
+			/value -35.5319148936
+			/unit 592476268
+		}
+	}
+	/event-3 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 2
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-4 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 51.9157648087
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 15.7778277993
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-5 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -47.5602836879
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 3.0141843972
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-6 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0014075023
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-7 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 38.6524822695
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-8 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -24.0460992908
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 30.4574468085
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-9 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 10.1063829787
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -88.6524822695
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-10 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -10.1063829787
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -48.9592338192
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-11 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 135.1063829787
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 55.8510638298
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-12 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 101.2847769029
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -2.4822695035
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-13 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0014132586
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-14 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -130.3191489362
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 3.5460992908
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-15 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_clear)
+		/localizedName [ 5
+			436c656172
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-16 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 1
+		/parameter-1 {
+			/key 1836349808
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 20
+				537761702066696c6c20616e64207374726f6b65
+			]
+			/value 7
+		}
+	}
+	/event-17 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 127.5590551181
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -4.1205673759
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527559055
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-18 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.75
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-19 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-20 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-21 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 8
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-6 {
+			/key 1685284913
+			/showInPalette -1
+			/type (unit real)
+			/value 2.0
+			/unit 592476268
+		}
+		/parameter-7 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-8 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-22 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-23 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 4.1205673759
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -70.8661531496
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 144.5669062992
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-24 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-25 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 127.5590551181
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -137.6117160887
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527559055
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-26 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-27 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 250.9290780142
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -70.8661531496
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 144.5669062992
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-28 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+}
+/action-4 {
+	/name [ 30
+		43617264205669736974204e67616e67202d2039636d207820352e35636d
+	]
+	/keyIndex 0
+	/colorIndex 4
+	/isOpen 0
+	/eventCount 29
+	/event-1 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_newDocument)
+		/localizedName [ 3
+			4e6577
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 24
+		/parameter-1 {
+			/key 1851878757
+			/showInPalette -1
+			/type (ustring)
+			/value [ 30
+				43617264205669736974204e67616e67202d2039636d207820352e35636d
+			]
+		}
+		/parameter-2 {
+			/key 1936028774
+			/showInPalette -1
+			/type (ustring)
+			/value [ 106
+				433a5c55736572735c44454c4c5c417070446174615c526f616d696e675c4164
+				6f62655c41646f626520496c6c7573747261746f722032352053657474696e67
+				735c656e5f55535c7836345c4e657720446f63756d656e742050726f66696c65
+				735c5072696e742e6169
+			]
+		}
+		/parameter-3 {
+			/key 1668246642
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-4 {
+			/key 2003072104
+			/showInPalette -1
+			/type (real)
+			/value 255.1181102362
+		}
+		/parameter-5 {
+			/key 1751476596
+			/showInPalette -1
+			/type (real)
+			/value 155.905511811
+		}
+		/parameter-6 {
+			/key 1920298098
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-7 {
+			/key 1918989172
+			/showInPalette -1
+			/type (integer)
+			/value 300
+		}
+		/parameter-8 {
+			/key 1886941298
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-9 {
+			/key 1953653102
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-10 {
+			/key 1852662114
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-11 {
+			/key 1633841763
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-12 {
+			/key 1633840244
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-13 {
+			/key 1633842032
+			/showInPalette -1
+			/type (real)
+			/value 20.0
+		}
+		/parameter-14 {
+			/key 1818653794
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-15 {
+			/key 1919382626
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-16 {
+			/key 1953460322
+			/showInPalette -1
+			/type (real)
+			/value 1.4173
+		}
+		/parameter-17 {
+			/key 1651471458
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-18 {
+			/key 1818454882
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-19 {
+			/key 1735537010
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-20 {
+			/key 1735536999
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-21 {
+			/key 1735536994
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-22 {
+			/key 1735537266
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-23 {
+			/key 1735537255
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-24 {
+			/key 1735537250
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+	}
+	/event-2 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -1.241131644
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-3 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 2
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-4 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 51.9157648087
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 15.7778277993
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-5 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_rectTool)
+		/localizedName [ 14
+			52656374616e676c6520546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 6
+		/parameter-1 {
+			/key 1953460076
+			/showInPalette -1
+			/type (integer)
+			/value 15
+		}
+		/parameter-2 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 42.0212765957
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1751607412
+			/showInPalette -1
+			/type (unit real)
+			/value 4.0780141844
+			/unit 592476268
+		}
+		/parameter-4 {
+			/key 1668182644
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-5 {
+			/key 1668183128
+			/showInPalette -1
+			/type (unit real)
+			/value 64.4929078014
+			/unit 592476268
+		}
+		/parameter-6 {
+			/key 1668183129
+			/showInPalette -1
+			/type (unit real)
+			/value -25.7765957447
+			/unit 592476268
+		}
+	}
+	/event-6 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -37.0567375887
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -2.0390070922
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-7 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -25.3971631206
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -2.4822695035
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-8 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 77.4822695035
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -2.4822695035
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-9 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -58.4432624113
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 30.8085106383
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-10 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -1.1276595745
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-11 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -151.9622493997
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-12 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 1.2079633663
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-13 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 157.9787234043
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 61.3475177305
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-14 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 74.1571173284
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -4.7872340426
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-15 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -1.1726699056
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-16 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_clear)
+		/localizedName [ 5
+			436c656172
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-17 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 1
+		/parameter-1 {
+			/key 1836349808
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 20
+				537761702066696c6c20616e64207374726f6b65
+			]
+			/value 7
+		}
+	}
+	/event-18 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 127.5590551181
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -3.9432624113
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527559055
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-19 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.75
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-20 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-21 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-22 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 8
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-6 {
+			/key 1685284913
+			/showInPalette -1
+			/type (unit real)
+			/value 2.0
+			/unit 592476268
+		}
+		/parameter-7 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-8 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-23 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-24 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 3.9432624113
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -77.9527673228
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 158.7401346457
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-25 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-26 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 251.1748478249
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -77.9527673228
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 158.7401346457
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-27 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-28 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 127.5590551181
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -151.9622493997
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527559055
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-29 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+}
+/action-5 {
+	/name [ 28
+		4361726420566973697420446f63202d20352e34636d20782039636d
+	]
+	/keyIndex 0
+	/colorIndex 4
+	/isOpen 0
+	/eventCount 26
+	/event-1 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_newDocument)
+		/localizedName [ 3
+			4e6577
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 24
+		/parameter-1 {
+			/key 1851878757
+			/showInPalette -1
+			/type (ustring)
+			/value [ 28
+				4361726420566973697420446f63202d20352e34636d20782039636d
+			]
+		}
+		/parameter-2 {
+			/key 1936028774
+			/showInPalette -1
+			/type (ustring)
+			/value [ 106
+				433a5c55736572735c44454c4c5c417070446174615c526f616d696e675c4164
+				6f62655c41646f626520496c6c7573747261746f722032352053657474696e67
+				735c656e5f55535c7836345c4e657720446f63756d656e742050726f66696c65
+				735c5072696e742e6169
+			]
+		}
+		/parameter-3 {
+			/key 1668246642
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-4 {
+			/key 2003072104
+			/showInPalette -1
+			/type (real)
+			/value 153.0708661417
+		}
+		/parameter-5 {
+			/key 1751476596
+			/showInPalette -1
+			/type (real)
+			/value 255.1181102362
+		}
+		/parameter-6 {
+			/key 1920298098
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-7 {
+			/key 1918989172
+			/showInPalette -1
+			/type (integer)
+			/value 300
+		}
+		/parameter-8 {
+			/key 1886941298
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-9 {
+			/key 1953653102
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-10 {
+			/key 1852662114
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-11 {
+			/key 1633841763
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-12 {
+			/key 1633840244
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-13 {
+			/key 1633842032
+			/showInPalette -1
+			/type (real)
+			/value 20.0
+		}
+		/parameter-14 {
+			/key 1818653794
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-15 {
+			/key 1919382626
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-16 {
+			/key 1953460322
+			/showInPalette -1
+			/type (real)
+			/value 1.4173
+		}
+		/parameter-17 {
+			/key 1651471458
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-18 {
+			/key 1818454882
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-19 {
+			/key 1735537010
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-20 {
+			/key 1735536999
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-21 {
+			/key 1735536994
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-22 {
+			/key 1735537266
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-23 {
+			/key 1735537255
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-24 {
+			/key 1735537250
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+	}
+	/event-2 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 51.9157648087
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 15.7778277993
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-3 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_rectTool)
+		/localizedName [ 14
+			52656374616e676c6520546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 6
+		/parameter-1 {
+			/key 1953460076
+			/showInPalette -1
+			/type (integer)
+			/value 15
+		}
+		/parameter-2 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 75.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1751607412
+			/showInPalette -1
+			/type (unit real)
+			/value 5.3370786517
+			/unit 592476268
+		}
+		/parameter-4 {
+			/key 1668182644
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-5 {
+			/key 1668183128
+			/showInPalette -1
+			/type (unit real)
+			/value 83.0505617978
+			/unit 592476268
+		}
+		/parameter-6 {
+			/key 1668183129
+			/showInPalette -1
+			/type (unit real)
+			/value -68.9494382022
+			/unit 592476268
+		}
+	}
+	/event-4 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -40.7303370787
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 66.2808988764
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-5 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 4.7752808989
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -48.8764044944
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-6 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -42.8876404494
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 8.9887640449
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-7 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 3.595505618
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-8 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 77.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -21.3483146067
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-9 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 67.1551358047
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 14.3258426966
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-10 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -3.4235158807
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-11 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -85.6741573034
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -79.4943820225
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-12 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 6.4606741573
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -120.2978855171
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-13 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_clear)
+		/localizedName [ 5
+			436c656172
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-14 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 1
+		/parameter-1 {
+			/key 1836349808
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 20
+				537761702066696c6c20616e64207374726f6b65
+			]
+			/value 7
+		}
+	}
+	/event-15 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 76.5354330709
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -8.4157303371
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 155.905511811
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-16 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.75
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-17 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-18 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-19 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 8
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-6 {
+			/key 1685284913
+			/showInPalette -1
+			/type (unit real)
+			/value 2.0
+			/unit 592476268
+		}
+		/parameter-7 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-8 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-20 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-21 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 8.4157303371
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -127.5590665354
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527330709
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-22 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-23 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 144.6551358047
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -127.5590665354
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527330709
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-24 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-25 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 76.5354330709
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -246.7023798991
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 155.905511811
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-26 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+}
+/action-6 {
+	/name [ 26
+		4361726420566973697420446f63202d2035636d20782039636d
+	]
+	/keyIndex 0
+	/colorIndex 4
+	/isOpen 0
+	/eventCount 26
+	/event-1 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_newDocument)
+		/localizedName [ 3
+			4e6577
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 24
+		/parameter-1 {
+			/key 1851878757
+			/showInPalette -1
+			/type (ustring)
+			/value [ 26
+				4361726420566973697420446f63202d2035636d20782039636d
+			]
+		}
+		/parameter-2 {
+			/key 1936028774
+			/showInPalette -1
+			/type (ustring)
+			/value [ 106
+				433a5c55736572735c44454c4c5c417070446174615c526f616d696e675c4164
+				6f62655c41646f626520496c6c7573747261746f722032352053657474696e67
+				735c656e5f55535c7836345c4e657720446f63756d656e742050726f66696c65
+				735c5072696e742e6169
+			]
+		}
+		/parameter-3 {
+			/key 1668246642
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-4 {
+			/key 2003072104
+			/showInPalette -1
+			/type (real)
+			/value 141.7322834646
+		}
+		/parameter-5 {
+			/key 1751476596
+			/showInPalette -1
+			/type (real)
+			/value 255.1181102362
+		}
+		/parameter-6 {
+			/key 1920298098
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-7 {
+			/key 1918989172
+			/showInPalette -1
+			/type (integer)
+			/value 300
+		}
+		/parameter-8 {
+			/key 1886941298
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-9 {
+			/key 1953653102
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-10 {
+			/key 1852662114
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-11 {
+			/key 1633841763
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-12 {
+			/key 1633840244
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-13 {
+			/key 1633842032
+			/showInPalette -1
+			/type (real)
+			/value 20.0
+		}
+		/parameter-14 {
+			/key 1818653794
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-15 {
+			/key 1919382626
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-16 {
+			/key 1953460322
+			/showInPalette -1
+			/type (real)
+			/value 1.4173
+		}
+		/parameter-17 {
+			/key 1651471458
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-18 {
+			/key 1818454882
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-19 {
+			/key 1735537010
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-20 {
+			/key 1735536999
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-21 {
+			/key 1735536994
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-22 {
+			/key 1735537266
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-23 {
+			/key 1735537255
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-24 {
+			/key 1735537250
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+	}
+	/event-2 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 51.9157648087
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 15.7778277993
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-3 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_rectTool)
+		/localizedName [ 14
+			52656374616e676c6520546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 6
+		/parameter-1 {
+			/key 1953460076
+			/showInPalette -1
+			/type (integer)
+			/value 15
+		}
+		/parameter-2 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 59.8314606742
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1751607412
+			/showInPalette -1
+			/type (unit real)
+			/value 7.0224719101
+			/unit 592476268
+		}
+		/parameter-4 {
+			/key 1668182644
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-5 {
+			/key 1668183128
+			/showInPalette -1
+			/type (unit real)
+			/value 69.7471910112
+			/unit 592476268
+		}
+		/parameter-6 {
+			/key 1668183129
+			/showInPalette -1
+			/type (unit real)
+			/value -74.5674157303
+			/unit 592476268
+		}
+	}
+	/event-4 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -66.2359550562
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 8.7078651685
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-5 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 56.7415730337
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 15.4494382022
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-6 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -31.1516853933
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 46.0842696629
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-7 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -4.1685393258
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-8 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -246.466424843
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-9 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 2.6796425728
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-10 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 62.3595505618
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 53.3707865169
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-11 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 45.1311598691
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 47.191011236
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-12 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 2.5188003185
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-13 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_clear)
+		/localizedName [ 5
+			436c656172
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-14 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 1
+		/parameter-1 {
+			/key 1836349808
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 20
+				537761702066696c6c20616e64207374726f6b65
+			]
+			/value 7
+		}
+	}
+	/event-15 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 70.8661417323
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -8.6516853933
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 144.5669291339
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-16 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.75
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-17 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-18 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-19 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 8
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-6 {
+			/key 1685284913
+			/showInPalette -1
+			/type (unit real)
+			/value 2.0
+			/unit 592476268
+		}
+		/parameter-7 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-8 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-20 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-21 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 8.6516853933
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -127.5590665354
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527330709
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-22 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-23 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 133.0805980713
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -127.5590665354
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527330709
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-24 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-25 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 70.8661417323
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -246.466424843
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 144.5669291339
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-26 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+}
+/action-7 {
+	/name [ 28
+		4361726420566973697420446f63202d20352e35636d20782039636d
+	]
+	/keyIndex 0
+	/colorIndex 4
+	/isOpen 0
+	/eventCount 24
+	/event-1 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_newDocument)
+		/localizedName [ 3
+			4e6577
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 24
+		/parameter-1 {
+			/key 1851878757
+			/showInPalette -1
+			/type (ustring)
+			/value [ 28
+				4361726420566973697420446f63202d20352e35636d20782039636d
+			]
+		}
+		/parameter-2 {
+			/key 1936028774
+			/showInPalette -1
+			/type (ustring)
+			/value [ 106
+				433a5c55736572735c44454c4c5c417070446174615c526f616d696e675c4164
+				6f62655c41646f626520496c6c7573747261746f722032352053657474696e67
+				735c656e5f55535c7836345c4e657720446f63756d656e742050726f66696c65
+				735c5072696e742e6169
+			]
+		}
+		/parameter-3 {
+			/key 1668246642
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-4 {
+			/key 2003072104
+			/showInPalette -1
+			/type (real)
+			/value 155.905511811
+		}
+		/parameter-5 {
+			/key 1751476596
+			/showInPalette -1
+			/type (real)
+			/value 255.1181102362
+		}
+		/parameter-6 {
+			/key 1920298098
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-7 {
+			/key 1918989172
+			/showInPalette -1
+			/type (integer)
+			/value 300
+		}
+		/parameter-8 {
+			/key 1886941298
+			/showInPalette -1
+			/type (integer)
+			/value 2
+		}
+		/parameter-9 {
+			/key 1953653102
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-10 {
+			/key 1852662114
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-11 {
+			/key 1633841763
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-12 {
+			/key 1633840244
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-13 {
+			/key 1633842032
+			/showInPalette -1
+			/type (real)
+			/value 20.0
+		}
+		/parameter-14 {
+			/key 1818653794
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-15 {
+			/key 1919382626
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-16 {
+			/key 1953460322
+			/showInPalette -1
+			/type (real)
+			/value 1.4173
+		}
+		/parameter-17 {
+			/key 1651471458
+			/showInPalette -1
+			/type (real)
+			/value 1.4173228346
+		}
+		/parameter-18 {
+			/key 1818454882
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-19 {
+			/key 1735537010
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-20 {
+			/key 1735536999
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-21 {
+			/key 1735536994
+			/showInPalette -1
+			/type (integer)
+			/value 65535
+		}
+		/parameter-22 {
+			/key 1735537266
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-23 {
+			/key 1735537255
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+		/parameter-24 {
+			/key 1735537250
+			/showInPalette -1
+			/type (integer)
+			/value 52428
+		}
+	}
+	/event-2 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 1768186740
+			/showInPalette -1
+			/type (ustring)
+			/value [ 10
+				46696c6c20636f6c6f72
+			]
+		}
+		/parameter-2 {
+			/key 1718185068
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+		/parameter-3 {
+			/key 1954115685
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				434d594b20636f6c6f72
+			]
+			/value 4
+		}
+		/parameter-4 {
+			/key 1668899182
+			/showInPalette -1
+			/type (unit real)
+			/value 51.9157648087
+			/unit 592474723
+		}
+		/parameter-5 {
+			/key 1835496545
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+		/parameter-6 {
+			/key 2036690039
+			/showInPalette -1
+			/type (unit real)
+			/value 15.7778277993
+			/unit 592474723
+		}
+		/parameter-7 {
+			/key 1651270507
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592474723
+		}
+	}
+	/event-3 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_rectTool)
+		/localizedName [ 14
+			52656374616e676c6520546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 6
+		/parameter-1 {
+			/key 1953460076
+			/showInPalette -1
+			/type (integer)
+			/value 15
+		}
+		/parameter-2 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 8.7078651685
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1751607412
+			/showInPalette -1
+			/type (unit real)
+			/value 71.6292134831
+			/unit 592476268
+		}
+		/parameter-4 {
+			/key 1668182644
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-5 {
+			/key 1668183128
+			/showInPalette -1
+			/type (unit real)
+			/value 63.5449438202
+			/unit 592476268
+		}
+		/parameter-6 {
+			/key 1668183129
+			/showInPalette -1
+			/type (unit real)
+			/value -79.0617977528
+			/unit 592476268
+		}
+	}
+	/event-4 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value -59.191011236
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 14.606741573
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-5 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 31.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 60.1404494382
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-6 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 6.808988764
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-7 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -246.4888967531
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-8 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 0.0
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -2.3990091126
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-9 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 115.7762983279
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value 65.7303370787
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-10 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_move)
+		/localizedName [ 4
+			4d6f7665
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 3
+		/parameter-1 {
+			/key 1752136302
+			/showInPalette -1
+			/type (unit real)
+			/value 2.692028665
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1987339116
+			/showInPalette -1
+			/type (unit real)
+			/value -0.0
+			/unit 592476268
+		}
+		/parameter-3 {
+			/key 1668247673
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+	}
+	/event-11 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_clear)
+		/localizedName [ 5
+			436c656172
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-12 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setColor)
+		/localizedName [ 9
+			53657420636f6c6f72
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 1
+		/parameter-1 {
+			/key 1836349808
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 20
+				537761702066696c6c20616e64207374726f6b65
+			]
+			/value 7
+		}
+	}
+	/event-13 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 77.9527559055
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -8.6292134831
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 158.7401574803
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-14 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.75
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-15 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.5
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-16 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 7
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 0
+		}
+		/parameter-6 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-7 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-17 {
+		/useRulersIn1stQuadrant 0
+		/internalName (ai_plugin_setStroke)
+		/localizedName [ 10
+			536574205374726f6b65
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 8
+		/parameter-1 {
+			/key 2003072104
+			/showInPalette -1
+			/type (unit real)
+			/value 0.25
+			/unit 592476268
+		}
+		/parameter-2 {
+			/key 1667330094
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 8
+				4275747420436170
+			]
+			/value 0
+		}
+		/parameter-3 {
+			/key 1836344690
+			/showInPalette -1
+			/type (real)
+			/value 10.0
+		}
+		/parameter-4 {
+			/key 1785686382
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 10
+				4d69746572204a6f696e
+			]
+			/value 0
+		}
+		/parameter-5 {
+			/key 1684825454
+			/showInPalette -1
+			/type (integer)
+			/value 1
+		}
+		/parameter-6 {
+			/key 1685284913
+			/showInPalette -1
+			/type (unit real)
+			/value 2.0
+			/unit 592476268
+		}
+		/parameter-7 {
+			/key 1684104298
+			/showInPalette -1
+			/type (boolean)
+			/value 0
+		}
+		/parameter-8 {
+			/key 1634494318
+			/showInPalette -1
+			/type (enumerated)
+			/name [ 6
+				43656e746572
+			]
+			/value 0
+		}
+	}
+	/event-18 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-19 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 8.6292134831
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -127.5590665354
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527330709
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-20 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-21 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 147.2762983279
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -127.5590665354
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 257.9527330709
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 270.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-22 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+	/event-23 {
+		/useRulersIn1stQuadrant 0
+		/internalName (SimpTools LineSegTool Event)
+		/localizedName [ 17
+			4c696e65205365676d656e7420546f6f6c
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 1
+		/showDialog 0
+		/parameterCount 5
+		/parameter-1 {
+			/key 1481593415
+			/showInPalette -1
+			/type (real)
+			/value 77.9527559055
+		}
+		/parameter-2 {
+			/key 1498370631
+			/showInPalette -1
+			/type (real)
+			/value -246.4888967531
+		}
+		/parameter-3 {
+			/key 1279610439
+			/showInPalette -1
+			/type (real)
+			/value 158.7401574803
+		}
+		/parameter-4 {
+			/key 1095649100
+			/showInPalette -1
+			/type (real)
+			/value 0.0
+		}
+		/parameter-5 {
+			/key 1313818188
+			/showInPalette -1
+			/type (boolean)
+			/value 1
+		}
+	}
+	/event-24 {
+		/useRulersIn1stQuadrant 0
+		/internalName (adobe_lock)
+		/localizedName [ 4
+			4c6f636b
+		]
+		/isOpen 0
+		/isOn 1
+		/hasDialog 0
+		/parameterCount 0
+	}
+}
